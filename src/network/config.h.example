@@ -1,0 +1,16 @@
+#pragma once
+
+// WiFi configuration
+#define WIFI_SSID "your_ssid_here"
+#define WIFI_PASSWORD "your_password_here"
+
+// WebSocket configuration
+#define WS_HOST "trafficlight.up.railway.app"
+#define WS_PORT 443
+#define WS_USE_SSL true
+#define WS_PATH "/"
+#define WS_RECONNECT_INTERVAL 5000
+
+// NTP configuration
+#define NTP_SERVER1 "pool.ntp.org"
+#define NTP_SERVER2 "time.nist.gov"
